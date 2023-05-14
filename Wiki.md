@@ -26,6 +26,7 @@ homepage inladen:
 ![image](https://github.com/FouadTaissate/server-side-rendering-visual-thinking/assets/112860051/58a13157-dee0-4b0b-afa3-6e23ec054283)
 
 **For each loop**
+
 ![image](https://github.com/FouadTaissate/server-side-rendering-visual-thinking/assets/112860051/b08ae968-bec3-43e4-a9c3-965a4ab0161f)
 
 link naar feedback: 
