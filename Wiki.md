@@ -37,6 +37,7 @@ Voor het integreren van het project heb ik gebruik gemaakt van github desktop en
 
 # Testen
 Ik heb voor deze opdracht een lighthouse test gebruikt:
+
 ![image](https://github.com/FouadTaissate/server-side-rendering-visual-thinking/assets/112860051/bd288b2c-0710-4a49-ab08-598eeb1a663b)
 
 ![image](https://github.com/FouadTaissate/server-side-rendering-visual-thinking/assets/112860051/0fdb874c-4e7b-41f0-8457-a6e2b24a0965)
